@@ -118,7 +118,7 @@ export default function FilmTV() {
             <img
               src="/images/RightOnTime.png"
               alt="Right on Time"
-              className="w-full h-105 object-cover object-[25%_center] md:object-center transform transition duration-500 group-hover:scale-110"
+              className="w-full h-105 object-cover object-[95%_center] scale-[1.15] md:scale-100 md:object-center transform transition duration-500 group-hover:scale-110"
             />
 
             <div className="absolute inset-0 bg-black/20 group-hover:bg-black/50 transition duration-500"></div>

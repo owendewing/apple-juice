@@ -7,6 +7,7 @@ export default function About() {
   const [showCalvinBio, setShowCalvinBio] = useState(false);
   const [showOwenBio, setShowOwenBio] = useState(false);
   const [showAshnaBio, setShowAshnaBio] = useState(false);
+  const [showKaylaBio, setShowKaylaBio] = useState(false);
 
   return (
     <div className="bg-white text-black min-h-screen">
@@ -189,6 +190,25 @@ export default function About() {
 
             <button
               onClick={() => setShowAshnaBio(true)}
+              className="-my-2 hover:text-gray-400 transition cursor-pointer font-secondary uppercase"
+            >
+              Read Bio
+            </button>
+          </div>
+          <div className="flex flex-col items-center">
+            <img
+              src="/images/Kayla.png"
+              alt="Kayna Rask"
+              className="w-70 h-90 object-cover rounded-lg mb-6"
+              style={{ objectPosition: "60% center" }}
+            />
+
+            <h3 className="text-2xl font-main">Kayla Rask</h3>
+
+            <p className="text-gray-400 mb-6 font-main">Graphic Designer</p>
+
+            <button
+              onClick={() => setShowKaylaBio(true)}
               className="-my-2 hover:text-gray-400 transition cursor-pointer font-secondary uppercase"
             >
               Read Bio
@@ -513,6 +533,28 @@ export default function About() {
                   Visit Personal Website
                 </a>
               </div>
+            </div>
+          </div>
+        </div>
+      )}
+      {showKaylaBio && (
+        <div className="fixed inset-0 bg-black/80 flex items-center justify-center p-8 z-50">
+          <div className="relative bg-white max-w-3xl p-10 overflow-y-auto max-h-[80vh]">
+            <button
+              onClick={() => setShowKaylaBio(false)}
+              className="absolute top-6 right-6 text-2xl text-gray-400 hover:text-black cursor-pointer"
+            >
+              ×
+            </button>
+            <h3 className="text-3xl mb-6 text-black font-main">Kayla Rask</h3>
+
+            <div className="space-y-4 text-black leading-relaxed text-secondary">
+              <p className="font-third">
+                A Graphic Designer, Illustrator, and Animator with a BFA in
+                Illustration from Parsons School of Design, passionate about
+                creative visual storytelling, bold design, and bringing ideas to
+                life through design, print, and motion.
+              </p>
             </div>
           </div>
         </div>
