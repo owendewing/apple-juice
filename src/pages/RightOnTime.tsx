@@ -2,7 +2,7 @@ export default function RightOnTime() {
   return (
     <div className="min-h-screen bg-[#F1F1F0] text-white">
       <div
-        className="h-[60vh] bg-cover bg-[20%_60%] sm:bg-[70%_25%] md:bg-[center_30%] lg:bg-[center_0%] flex items-end"
+        className="h-[60vh] bg-cover bg-[0%_60%] sm:bg-[70%_25%] md:bg-[center_30%] lg:bg-[center_0%] flex items-end"
         style={{ backgroundImage: "url('/images/RightOnTime.png')" }}
       >
         <div className=" w-full p-12">
