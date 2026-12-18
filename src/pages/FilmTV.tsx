@@ -110,6 +110,28 @@ export default function FilmTV() {
             </div>
           </div>
         </Link>
+        <Link
+          to="/film-tv/rightontime"
+          className="group block overflow-hidden rounded-lg"
+        >
+          <div className="relative">
+            <img
+              src="/images/RightOnTime.png"
+              alt="Right on Time"
+              className="w-full h-105 object-cover transform transition duration-500 group-hover:scale-110"
+            />
+
+            <div className="absolute inset-0 bg-black/20 group-hover:bg-black/50 transition duration-500"></div>
+
+            <div className="absolute bottom-6 left-6 text-2xl font-semibold">
+              Right on Time
+            </div>
+
+            <div className="absolute top-4 left-4 bg-white text-black text-xs px-3 py-1 rounded-full">
+              Development
+            </div>
+          </div>
+        </Link>
       </div>
     </div>
   );

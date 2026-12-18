@@ -6,6 +6,7 @@ export default function About() {
   const [showSethBio, setShowSethBio] = useState(false);
   const [showCalvinBio, setShowCalvinBio] = useState(false);
   const [showOwenBio, setShowOwenBio] = useState(false);
+  const [showAshnaBio, setShowAshnaBio] = useState(false);
 
   return (
     <div className="bg-white text-black min-h-screen">
@@ -169,6 +170,25 @@ export default function About() {
 
             <button
               onClick={() => setShowCalvinBio(true)}
+              className="-my-2 hover:text-gray-400 transition cursor-pointer font-secondary uppercase"
+            >
+              Read Bio
+            </button>
+          </div>
+          <div className="flex flex-col items-center">
+            <img
+              src="/images/Ashna.jpeg"
+              alt="Ashna Pathan"
+              className="w-70 h-90 object-cover rounded-lg mb-6"
+              style={{ objectPosition: "60% center" }}
+            />
+
+            <h3 className="text-2xl font-main">Ashna Pathan</h3>
+
+            <p className="text-gray-400 mb-6 font-main">Composer</p>
+
+            <button
+              onClick={() => setShowAshnaBio(true)}
               className="-my-2 hover:text-gray-400 transition cursor-pointer font-secondary uppercase"
             >
               Read Bio
@@ -446,6 +466,53 @@ export default function About() {
                 energy, and a collaborative spirit to every set. He attends the
                 University of Wisconsin–Whitewater through its LIFE program.
               </p>
+            </div>
+          </div>
+        </div>
+      )}
+      {showAshnaBio && (
+        <div className="fixed inset-0 bg-black/80 flex items-center justify-center p-8 z-50">
+          <div className="relative bg-white max-w-3xl p-10 overflow-y-auto max-h-[80vh]">
+            <button
+              onClick={() => setShowAshnaBio(false)}
+              className="absolute top-6 right-6 text-2xl text-gray-400 hover:text-black cursor-pointer"
+            >
+              ×
+            </button>
+            <h3 className="text-3xl mb-6 text-black font-main">Ashna Pathan</h3>
+
+            <div className="space-y-4 text-black leading-relaxed text-secondary">
+              <p className="font-third">
+                Ashna Pathan is a composer whose approach to scoring is marked
+                by a collaborative spirit, a distinctive sense of play, and a
+                genuine love of all forms of music. She recently scored the
+                AJWNI documentary Life Is Better with No Ice and is excited
+                about what else is on the horizon for the company.
+              </p>
+              <p className="font-third">
+                She is currently scoring the horror-comedy feature Hauntings,
+                directed by Karen Zipor. Her previous work includes Zipor's
+                award-winning animation The Worm's-Eye View of the Bird, the
+                Nishimoto Brothers' children's heist film Operation: Wet Paint,
+                and the rock musical Senior Year Is Gonna Kill Me!, which she
+                wrote and produced.
+              </p>
+              <p className="font-third">
+                Her scoring assistant credits include Wednesday, American Horror
+                Story, 9-1-1, Heretic, M3GAN 2.0, and Leave the World Behind.
+                She is an alumna of the Television Academy Foundation Fellowship
+                and the Peabody Conservatory's Music for New Media program.
+              </p>
+              <div className="pt-6">
+                <a
+                  href="https://www.ashnapathanmusic.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block bg-black text-white px-6 py-3 rounded-full font-main  text-sm tracking-wide hover:bg-gray-800 transition"
+                >
+                  Visit Personal Website
+                </a>
+              </div>
             </div>
           </div>
         </div>
